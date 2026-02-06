@@ -102,13 +102,13 @@ Each variant displays key specifications such as engine or motor details, mileag
 Vehicle-Configuration-System/
 │
 ├── src/
-│   ├── main.py                # User interaction and program flow
-│   ├── model_classes.py       # Car base class and vehicle variants
-│   └── validation.py          # Input validation logic
+│   ├── main.py                
+│   ├── model_classes.py      
+│   └── validation.py          
 │
 ├── docs/
-│   ├── Design_Document.pdf    # System design and class structure
-│   └── Test_Cases.pdf         # Functional and validation test cases
+│   ├── Design_Document.pdf   
+│   └── Test_Cases.pdf         
 │
 ├── README.md
 </pre>
@@ -155,3 +155,4 @@ Python | SQL | Power BI | Data Analytics
 <p>
 This project was developed to demonstrate core Python programming concepts, Object-Oriented Design, and basic software development practices.
 </p>
+
