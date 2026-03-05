@@ -146,7 +146,7 @@ Both documents are available in the <code>docs/</code> directory.
 ## Author
 <p>
 <b>Pranav Deshmukh</b><br>
-Python | SQL | Power BI | Data Analytics
+ Python Development - Python | SQL | Postman
 </p>
 
 ---
@@ -155,4 +155,5 @@ Python | SQL | Power BI | Data Analytics
 <p>
 This project was developed to demonstrate core Python programming concepts, Object-Oriented Design, and basic software development practices.
 </p>
+
 
